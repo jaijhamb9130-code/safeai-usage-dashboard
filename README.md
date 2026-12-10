@@ -38,7 +38,7 @@ With more time, I would add configurable service-level thresholds so the review 
 
 ## How I used Codex
 
-I used Codex to audit the supplied dataset, propose an implementation plan, and assist with the API, UI, and tests. I reviewed the data-handling decisions, kept the ambiguous October 19 record unchanged instead of inferring a correction, and verified the implementation through tests, linting, type-checking, a production build, and local API and UI checks.
+I used Codex to audit the supplied dataset, propose an implementation approach, and assist with the API, UI, and tests. I reviewed its data-handling decisions, kept ambiguous source records unchanged rather than inferring corrections, and verified the implementation through tests, linting, type-checking, a production build, and local API checks.
 
 ## Product context
 
