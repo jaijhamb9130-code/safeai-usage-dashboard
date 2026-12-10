@@ -1,0 +1,12 @@
+node_modules/
+.next/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+graphify-out/
+.serena/
+.code-review-graph.json
+AGENTS.md
+AGENT.md
+SAFEAI_CODEX_TAKE_HOME_GUIDE.md
